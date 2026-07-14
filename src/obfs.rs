@@ -30,7 +30,7 @@ pub const DEFAULT_DCID_LEN: usize = 8;
 
 /// Packet-number length, in bytes, that we emit (QUIC allows 1..=4).
 const PN_LEN: usize = 2;
-
+const _: () = assert!(PN_LEN >= 1 && PN_LEN <= 4);
 /// Upper bound on the obfs header size (`1 + max DCID + max PN`), used to size
 /// receive buffers with headroom regardless of the negotiated `dcid_len`.
 pub const MAX_HEADER: usize = 1 + 20 + 4;
