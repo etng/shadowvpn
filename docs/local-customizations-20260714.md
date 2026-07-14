@@ -57,8 +57,4 @@
 git diff upstream/main...local-customization-20260714
 ```
 
-原始移植前 patch 备份在 git-bundles 工作区：
-
-```text
-data/shadowvpn-local-customizations-before-rebase-20260714.patch
-```
+原始移植 patch 已在确认远端提交完整后删除；以后以本分支提交历史作为恢复来源。
